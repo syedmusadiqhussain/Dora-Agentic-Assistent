@@ -1,0 +1,9 @@
+gradio>=4.0.0
+python-dotenv
+requests
+elevenlabs
+openai-whisper
+torch
+opencv-python
+numpy
+Pillow
