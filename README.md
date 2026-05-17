@@ -1,4 +1,4 @@
-# 🤖 Dora - Agentic AI Vision Assistant
+#  Dora - Agentic AI Vision Assistant
 
 Dora is a real-time AI assistant with live webcam vision, voice input, 
 and voice output. Ask Dora anything about what it sees through your camera 
@@ -6,7 +6,7 @@ and voice output. Ask Dora anything about what it sees through your camera
 
 ---
 
-## ✨ Features
+##  Features
 
 - 📷 **Live Webcam Vision** — Capture frames and send them to AI for analysis
 - 🎤 **Voice Input** — Speak your question using your microphone (Whisper STT)
@@ -43,7 +43,7 @@ dora-agentic-assistant/
 └── README.md            # This file
 ```
 
-🚀 Quick Start
+Quick Start
 1. Clone the repository
 ```bash
 git clone https://github.com/syedmusadiqhussain/Dora-Agentic-Assistent.git
